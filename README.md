@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/logo-wide-dark.png">
+    <img src="docs/images/logo-wide-light.png" width="420" alt="Wetrun">
+  </picture>
+</p>
+
 # Wetrun
 
 [![ci](https://github.com/wetrun/2026-OSS-TeamH-Wetrun/actions/workflows/ci.yml/badge.svg)](https://github.com/wetrun/2026-OSS-TeamH-Wetrun/actions/workflows/ci.yml)
