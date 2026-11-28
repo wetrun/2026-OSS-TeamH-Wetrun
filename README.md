@@ -1,4 +1,9 @@
-# Wetrun
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/logo-wide-dark.png">
+    <img src="docs/images/logo-wide-light.png" width="420" alt="Wetrun">
+  </picture>
+</p>
 
 [![ci](https://github.com/wetrun/2026-OSS-TeamH-Wetrun/actions/workflows/ci.yml/badge.svg)](https://github.com/wetrun/2026-OSS-TeamH-Wetrun/actions/workflows/ci.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
@@ -9,7 +14,7 @@ restic 백업으로 Docker Compose 서비스를 운영과 끊긴 격리 환경�
 결과는 `pass`·`fail`·`error`로 나누어 터미널 요약, JSON 리포트, Discord 알림으로 알린다. 첫 대상 서비스는 [Immich](https://immich.app)(사진 관리)다.
 
 <p align="center">
-  <img src="docs/images/alert-fail.png" width="560" alt="FAIL 알림 카드. restore부터 ready까지 통과하고 photos 단계에서 실패, 이유는 원본 다운로드 실패 (HTTP 404): sample-04-purple.png">
+  <img src="docs/images/alert-fail.png" width="620" alt="FAIL 알림 카드. restore부터 ready까지 통과하고 photos 단계에서 실패, 이유는 원본 다운로드 실패 (HTTP 404): sample-01-red.png">
 </p>
 <p align="center"><sub>사진 원본 1장을 지운 백업을 검사한 Discord 알림. 서버 응답 확인(ready)은 통과했고, 원본을 내려받는 photos 단계에서 잡았다.</sub></p>
 

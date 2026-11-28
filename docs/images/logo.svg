@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9790F4"/><stop offset=".55" stop-color="#68BAEE"/><stop offset="1" stop-color="#52D2DE"/></linearGradient>
+  <radialGradient id="gloss" cx=".2" cy=".1" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".30"/><stop offset="1" stop-color="#2F6FB0" stop-opacity=".35"/></linearGradient>
+  <filter id="sh" filterUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dy="10"/><feComponentTransfer><feFuncA type="linear" slope=".25"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="frost" filterUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><feGaussianBlur stdDeviation="4"/></filter>
+  <mask id="below" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#000"/><path d="M0 300 C 64 272, 128 328, 192 300 S 320 272, 384 300 S 480 328, 512 300 L512 512 L0 512 Z" fill="#fff"/></mask><mask id="above" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><path d="M0 300 C 64 272, 128 328, 192 300 S 320 272, 384 300 S 480 328, 512 300 L512 512 L0 512 Z" fill="#000"/></mask>
+</defs>
+<rect width="512" height="512" fill="url(#bg)"/>
+<rect width="512" height="512" fill="url(#gloss)"/>
+<g mask="url(#above)"><path d="M128 156 L190 360 L256 184 L322 360 L384 156" filter="url(#sh)" fill="none" stroke="#fff" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M0 300 C 64 272, 128 328, 192 300 S 320 272, 384 300 S 480 328, 512 300 L512 512 L0 512 Z" fill="url(#glass)"/>
+<g mask="url(#below)"><path d="M128 156 L190 360 L256 184 L322 360 L384 156" filter="url(#frost)" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M0 300 C 64 272, 128 328, 192 300 S 320 272, 384 300 S 480 328, 512 300" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="6"/>
+<path d="M0 300 C 64 272, 128 328, 192 300 S 320 272, 384 300 S 480 328, 512 300" transform="translate(0 10)" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="4"/>
+</svg>
