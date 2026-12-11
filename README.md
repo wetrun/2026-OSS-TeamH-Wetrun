@@ -88,9 +88,9 @@ Immich로 정상 백업과 일부러 망가뜨린 백업을 직접 돌려 본 �
 
 ## 빠른 시작
 
-필요한 것: Linux(Windows는 WSL2 Ubuntu), Docker Compose v2, restic 0.18 이상, [uv](https://docs.astral.sh/uv/), make.
-실행에는 PyYAML이, 개발에는 pytest와 ruff가 필요하며, 모두 `make install` 때 uv가 자동으로 설치한다.
-설치는 [온보딩 3절](docs/onboarding.md#3-개발-환경-준비)을 본다.
+- **필요한 것:** Linux(Windows는 WSL2 Ubuntu), Docker Compose v2, restic 0.18 이상, [uv](https://docs.astral.sh/uv/), make
+- **필요 라이브러리:** 실행에는 PyYAML, 개발에는 pytest와 ruff. 모두 `make install` 때 uv가 자동으로 설치한다.
+- **설치 방법:** [온보딩 3절](docs/onboarding.md#3-개발-환경-준비)을 본다.
 
 ```sh
 git clone https://github.com/wetrun/2026-OSS-TeamH-Wetrun.git
